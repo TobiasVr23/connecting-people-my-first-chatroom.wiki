@@ -1,0 +1,1 @@
+![Schermopname (82)](https://github.com/TobiasVr23/connecting-people-my-first-chatroom/assets/112855854/25cab206-72bd-44b1-b226-9b52969f8e02)
